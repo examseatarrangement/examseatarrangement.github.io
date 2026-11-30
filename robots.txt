@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://examseatarrangement.github.io/sitemap.xml
